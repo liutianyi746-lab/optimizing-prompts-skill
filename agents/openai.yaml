@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词优化器"
+  short_description: "诊断并重构对话、写作、编程、智能体、绘图和视频生成提示词"
+  default_prompt: "Use $optimizing-prompts to diagnose and improve my prompt."
